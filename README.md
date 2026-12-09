@@ -1,5 +1,7 @@
 # sql-self-healer
 
+简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md)
+
 自然语言转 SQL + 报错自愈（LangGraph）。配套《Codex 从入门到项目实践》卷四。
 
 ## 快速开始
